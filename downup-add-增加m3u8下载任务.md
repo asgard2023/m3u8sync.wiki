@@ -1,7 +1,7 @@
 示例：http://localhost:9290/downup/add?roomId=xxx&format=xxx&m3u8Url=xxxx
 请求类型：post
 参数：
-- roomId 必填，房间
+- roomId 必填，房间Id，视频文件夹
 - m3u8Url 可选，为空表示动态生成，否则就以这个m3u8Url作为m3u8下载地址
 - format 可选(为空时取yml配置的downup.format)，如果url为空，则会根据format与yml配置的dowup.nginx-url动态生成url
 - callback(baseUrl,paramUrl) 可选，如果为空则用ymal的callback配置，用于下载完成后回调对应接口
