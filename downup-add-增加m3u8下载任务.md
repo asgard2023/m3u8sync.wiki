@@ -12,10 +12,10 @@ downup:
   format: '{roomId}/{roomId}.m3u8'
   nginx-url: http://175.178.252.112:81/m3u8/live/
 ```
-- 示例1：   
+- 示例1，参数如下：   
     roomId=12344678   
  则下载的m3u8Url=http://175.178.252.112:81/m3u8/live/12344678/12344678.m3u8
-- 示例2： 
+- 示例2，参数如下： 
 ```    downup.nginx-url=http://175.178.252.112:81/m3u8/live/ 
     format={roomId}/index.m3u8  
     roomId=wukong
