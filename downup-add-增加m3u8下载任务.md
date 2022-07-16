@@ -16,8 +16,16 @@
     roomId=wukong
  则下载的m3u8Url=http://175.178.252.112:81/m3u8/live/wukong/index.m3u8
 
-下载完成后可回调地址：
-- baseUrl+paramUrl.replace({roomId},roomId)
+## 下载完成后可回调地址：
+例如：
+```
+callback:
+  baseUrl: http://localhost:9291
+  paramUrl: m3u8Sync/callback/{roomId}
+  open: true
+```
+- 回调接口产生格式：callbackUrl=baseUrl+paramUrl.replace({roomId},roomId)
+- 如果roomId=12344678，则回调的接口地址为：callbackUrl=http://localhost:9291/m3u8Sync/callback/12344678
 - 如果开启回调，则收到回调接口的返回ok，才算成功，否则视为下载异常，加入异常队列，以便于下次重试。
 
  
