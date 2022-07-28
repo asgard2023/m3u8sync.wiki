@@ -1,4 +1,4 @@
-示例：http://localhost:9290/downup/add?roomId=xxx&format=xxx&m3u8Url=xxxx
+示例：http://localhost:9290/downup/addAsync?roomId=xxx&format=xxx&m3u8Url=xxxx
 请求类型：post
 参数：
 - roomId 必填，房间Id，视频文件夹
